@@ -28,7 +28,7 @@
 - 📈 **Lap telemetry:** compare two laps and see where the time goes, corner by corner
 - 🚦 **Made for multiclass:** every class with its own colour and its own standings
 - 🌗 **Dark or light window,** or the same as Windows
-- 🔄 **Starts with Windows and updates itself,** never while you are driving
+- 🔄 **Starts with Windows and updates itself,** never with a game open
 - 🔒 **Nothing is installed in the games.** The app only reads the data they publish, and your laps stay on your computer
 
 ## Install
@@ -37,7 +37,9 @@
 2. Windows may say that it does not know the publisher, because the installer has no paid digital signature. Choose **More info**, then **Run anyway**.
 3. Run the game in **borderless** or windowed mode. Exclusive full screen cannot show overlays.
 
-From then on, new versions arrive by themselves. The app tells you when one is ready: choose **Restart and update**, or **Later**.
+From then on, new versions arrive by themselves. The app finds them while it is open, but leaves you alone while a game is running. When one is ready it says what changed: choose **Restart and update**, or **Later**.
+
+<img src="images/update.png" width="420" alt="The window that announces a new version, with what changed">
 
 The app starts with Windows, closed to the icon beside the clock. **Settings → App → Start with Windows** turns that off.
 
