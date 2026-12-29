@@ -21,10 +21,12 @@
 ## Why SimOverlays
 
 - 🏁 **20 overlays** for racing, the car, driving and coaching
+- 🏎️ **Two skins:** the look of the app, or one like the HUD of Le Mans Ultimate
 - 🎨 **Yours to change:** position, size, colours, font and options of each overlay
 - 🔀 **A layout for each session:** Practice, Qualifying, Race and Endurance, changed by itself
 - 📈 **Lap telemetry:** compare two laps and see where the time goes, corner by corner
 - 🚦 **Made for multiclass:** every class with its own colour and its own standings
+- 🌗 **Dark or light window,** or the same as Windows
 - 🔄 **Updates itself,** never while you are driving
 - 🔒 **Nothing is installed in the games.** The app only reads the data they publish, and your laps stay on your computer
 
@@ -34,7 +36,7 @@
 2. Windows may say that it does not know the publisher, because the installer has no paid digital signature. Choose **More info**, then **Run anyway**.
 3. Run the game in **borderless** or windowed mode. Exclusive full screen cannot show overlays.
 
-From then on, new versions arrive by themselves.
+From then on, new versions arrive by themselves. The app tells you when one is ready: choose **Restart and update**, or **Later**.
 
 ## First steps
 
@@ -79,11 +81,23 @@ Compare yourself live with a reference lap: when to brake, your pedals, speed, g
 
 <img src="images/coaching.gif" width="820" alt="Brake indicator, input comparison, speed comparison, line comparison, sectors and corner analysis">
 
+## Two skins
+
+The pictures above show the original skin. The **Le Mans Ultimate** skin looks like the game's own HUD: square dark panels, the class colours of the game, a white track map, a round gauge with gear, speed, revolutions and pedals, and full bars for fuel and energy.
+
+<img src="images/skin-lmu.png" width="900" alt="The same overlays with the Le Mans Ultimate skin">
+
+Choose it in **Appearance → Skin**. Each skin keeps its own colours and font, and changing it does not move or resize your overlays. It works in both simulators.
+
 ## The app
 
 **Every overlay has its own options,** with a live preview.
 
 <img src="images/app-overlays.png" width="820" alt="Overlays page">
+
+**Dark or light.** The sun or moon beside **Edit positions** switches the window. In **Settings → App** it can also follow Windows.
+
+<img src="images/app-light.png" width="820" alt="The same page in the light window">
 
 **Lap telemetry.** Every complete lap is saved. Pick two, and see the time gained or lost in each corner. Laps can be exported and shared with friends.
 
@@ -97,7 +111,7 @@ Compare yourself live with a reference lap: when to brake, your pedals, speed, g
 
 <img src="images/app-screen.png" width="820" alt="Screen view">
 
-**Appearance:** ready-made themes, or your own colours and font.
+**Appearance:** the two skins, ready-made themes, or your own colours and font.
 
 <img src="images/app-look.png" width="820" alt="Appearance page">
 
