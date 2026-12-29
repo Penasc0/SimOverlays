@@ -20,14 +20,15 @@
 
 ## Why SimOverlays
 
-- 🏁 **20 overlays** for racing, the car, driving and coaching
-- 🏎️ **Two skins:** the look of the app, or one like the HUD of Le Mans Ultimate
+- 🏁 **27 overlays** for racing, strategy, the car, driving and coaching
+- 🏎️ **Three skins:** the look of the app, Carbon, or one like the HUD of Le Mans Ultimate
 - 🎨 **Yours to change:** position, size, colours, font and options of each overlay
 - 🔀 **A layout for each session:** Practice, Qualifying, Race and Endurance, changed by itself
+- ⛽ **Strategy:** where you would rejoin after a stop, the laps to stop in, and what your rivals have left
 - 📈 **Lap telemetry:** compare two laps and see where the time goes, corner by corner
 - 🚦 **Made for multiclass:** every class with its own colour and its own standings
 - 🌗 **Dark or light window,** or the same as Windows
-- 🔄 **Updates itself,** never while you are driving
+- 🔄 **Starts with Windows and updates itself,** never while you are driving
 - 🔒 **Nothing is installed in the games.** The app only reads the data they publish, and your laps stay on your computer
 
 ## Install
@@ -37,6 +38,8 @@
 3. Run the game in **borderless** or windowed mode. Exclusive full screen cannot show overlays.
 
 From then on, new versions arrive by themselves. The app tells you when one is ready: choose **Restart and update**, or **Later**.
+
+The app starts with Windows, closed to the icon beside the clock. **Settings → App → Start with Windows** turns that off.
 
 ## First steps
 
@@ -59,13 +62,24 @@ Standings by class, Relative, Overtake Alert, Weather and Forecast.
 
 <img src="images/race.png" width="900" alt="Standings, relative, overtake alert, weather and forecast">
 
-Track Map with every car in the colour of its class, and a Radar for the cars beside you.
+Track Map with every car in the colour of its class and a yellow strip where you would rejoin after a stop, and a Radar for the cars beside you.
 
 <img src="images/map-radar.png" width="600" alt="Track map and radar">
 
+### ⛽ Strategy
+
+- **Pit Helper:** the position and the cars around you if you stopped now. In the pit lane, speed, limiter and distance to your box.
+- **Head to Head:** the rivals right ahead and right behind in your class, with gap, pace, energy and stops.
+- **Delta Trace:** where the time goes along the lap and in each corner.
+- **Lap Log, Session, Flags and Flat Map:** your laps, the time left, the flags with a warning for slow cars ahead, and the lap as a straight line.
+
+<img src="images/strategy.png" width="820" alt="Flat Map, Pit Helper, Head to Head, Delta Trace, Lap Log, Session and Flags">
+
+These seven start turned off. Turn on the ones you want on the **Overlays** page.
+
 ### 🔧 Car
 
-A fuel calculator that says what to add at the stop (virtual energy too, for the LMU cars that use it), tyre temperature, pressure and wear, and damage.
+A fuel calculator that says what to add at the stop, the laps to stop in and the target for one more lap (virtual energy too, for the LMU cars that use it), tyre temperature, pressure and wear, and damage.
 
 <img src="images/car.png" width="820" alt="Fuel calculator, tyres and damage">
 
@@ -81,13 +95,19 @@ Compare yourself live with a reference lap: when to brake, your pedals, speed, g
 
 <img src="images/coaching.gif" width="820" alt="Brake indicator, input comparison, speed comparison, line comparison, sectors and corner analysis">
 
-## Two skins
+## Three skins
 
-The pictures above show the original skin. The **Le Mans Ultimate** skin looks like the game's own HUD: square dark panels, the class colours of the game, a white track map, a round gauge with gear, speed, revolutions and pedals, and full bars for fuel and energy.
+The pictures above show the original skin.
+
+**Carbon** is black and compact, with slanted class colours and your own row in gold.
+
+<img src="images/skin-carbon.png" width="900" alt="Overlays with the Carbon skin">
+
+The **Le Mans Ultimate** skin looks like the game's own HUD: square dark panels, the class colours of the game, a white track map, a round gauge with gear, speed, revolutions and pedals, and full bars for fuel and energy.
 
 <img src="images/skin-lmu.png" width="900" alt="The same overlays with the Le Mans Ultimate skin">
 
-Choose it in **Appearance → Skin**. Each skin keeps its own colours and font, and changing it does not move or resize your overlays. It works in both simulators.
+Choose them in **Appearance → Skin**. Each simulator has its own skin, and the Le Mans Ultimate one is only for that game. Each skin keeps its own colours and font, and changing it does not move or resize your overlays.
 
 ## The app
 
@@ -111,7 +131,7 @@ Choose it in **Appearance → Skin**. Each skin keeps its own colours and font, 
 
 <img src="images/app-screen.png" width="820" alt="Screen view">
 
-**Appearance:** the two skins, ready-made themes, or your own colours and font.
+**Appearance:** the skins, ready-made themes (one for who does not tell red from green), or your own colours and font.
 
 <img src="images/app-look.png" width="820" alt="Appearance page">
 
@@ -130,11 +150,15 @@ Choose it in **Appearance → Skin**. Each skin keeps its own colours and font, 
 | Inputs, Delta, Sectors, Brake Indicator, Corner Analysis | ✅ | ✅ |
 | Forecast | ✅ | – |
 | Line Comparison | ✅ | – |
+| Pit Helper, Head to Head, Flags, Session, Lap Log, Delta Trace, Flat Map | ✅ | ✅ |
+| Speed limit of the pit lane | – | ✅ |
+| Energy or fuel of the rivals | ✅ online, when the server gives it | – |
+| Tyres of the rivals | AI cars only | cars of the same model as yours |
 | Penalties | ✅ | ✅ |
 | Country flags | online, when the game gives the country | ✅ |
 | Licence, safety rating, iRating | – | ✅ |
 
-iRacing support has had less testing on track than Le Mans Ultimate. If something looks wrong, please say so.
+iRacing support has had less testing on track than Le Mans Ultimate. If something looks wrong, please say so. The strategy overlays are new in 1.4.0 and have only been tested with simulated data so far.
 
 ## Questions
 
@@ -174,4 +198,4 @@ Nothing about you. It only downloads two files from this page, to see whether th
 
 ---
 
-<sub>An independent project, not affiliated with or endorsed by the makers of Le Mans Ultimate or iRacing. Names of games, cars and brands belong to their owners. The country flags are from <a href="https://github.com/lipis/flag-icons">flag-icons</a> (MIT) and the font is <a href="https://github.com/googlefonts/rubik">Rubik</a> (OFL).</sub>
+<sub>An independent project, not affiliated with or endorsed by the makers of Le Mans Ultimate or iRacing. Names of games, cars and brands belong to their owners. The country flags are from <a href="https://github.com/lipis/flag-icons">flag-icons</a> (MIT) and the fonts are <a href="https://github.com/googlefonts/rubik">Rubik</a> and Poppins (OFL).</sub>
