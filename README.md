@@ -26,7 +26,7 @@
 - 🔀 **A layout for each session:** Practice, Qualifying, Race and Endurance, changed by itself
 - ⛽ **Strategy:** where you would rejoin after a stop, the laps to stop in, and what your rivals have left
 - 📈 **Lap telemetry:** compare two laps and see where the time goes, corner by corner
-- 🚦 **Made for multiclass:** every class with its own colour and its own standings
+- 🚦 **Made for multiclass:** every class with its own standings and the colour the game gives it
 - 🌗 **Dark or light window,** or the same as Windows
 - 🔄 **Starts with Windows and updates itself,** never with a game open
 - 🔒 **Nothing is installed in the games.** The app only reads the data they publish, and your laps stay on your computer
@@ -113,7 +113,7 @@ Choose them in **Appearance → Skin**. Each simulator has its own skin, and the
 
 ## The app
 
-**Every overlay has its own options,** with a live preview.
+**Every overlay has its own options,** with a live preview. In Standings and Relative you choose apart the tyres, the virtual energy and the fuel, and when something does not fit the app says so and can make the overlay wider.
 
 <img src="images/app-overlays.png" width="820" alt="Overlays page">
 
@@ -154,7 +154,9 @@ Choose them in **Appearance → Skin**. Each simulator has its own skin, and the
 | Line Comparison | ✅ | – |
 | Pit Helper, Head to Head, Flags, Session, Lap Log, Delta Trace, Flat Map | ✅ | ✅ |
 | Speed limit of the pit lane | – | ✅ |
-| Energy or fuel of the rivals | ✅ online, when the server gives it | – |
+| Virtual energy of the rivals | ✅ | – |
+| Fuel of the rivals | ✅ online, when the server gives it | – |
+| Class colours | ✅ the ones of the game | ✅ the ones of each race |
 | Compound of the rivals | AI cars only | cars of the same model as yours |
 | Laps on the tyres of the rivals | ✅ exact for AI cars, worked out from the stops online (~) | ✅ worked out from the stops (~) |
 | Penalties | ✅ | ✅ |
