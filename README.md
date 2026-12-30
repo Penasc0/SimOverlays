@@ -60,7 +60,7 @@ No game open? **Show with demo data** shows them right away.
 
 ### 🏁 Race
 
-Standings by class, Relative, Overtake Alert, Weather and Forecast.
+Standings by class, Relative, Overtake Alert, Weather and Forecast. In a race, the Standings show the places each driver has gained or lost since the start and, in Le Mans Ultimate, how damaged the cars are: the ones of your class, or all of them.
 
 <img src="images/race.png" width="900" alt="Standings, relative, overtake alert, weather and forecast">
 
@@ -159,6 +159,8 @@ Choose them in **Appearance → Skin**. Each simulator has its own skin, and the
 | Speed limit of the pit lane | – | ✅ |
 | Virtual energy of the rivals | ✅ | – |
 | Fuel of the rivals, in litres | AI cars only: online the game does not give it | – |
+| Damage of the rivals, in the standings | ✅ | – |
+| Places gained or lost since the start | ✅ | ✅ |
 | Class colours | ✅ the ones of the game | ✅ the ones of each race |
 | Compound of the rivals | ✅ | cars of the same model as yours |
 | Penalties | ✅ | ✅ |
