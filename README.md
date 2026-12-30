@@ -71,7 +71,7 @@ Track Map with every car in the colour of its class and a yellow strip where you
 ### ⛽ Strategy
 
 - **Pit Helper:** the position and the cars around you if you stopped now. In the pit lane, speed, limiter and distance to your box.
-- **Head to Head:** the rivals right ahead and right behind in your class, with gap, pace, energy and stops.
+- **Head to Head:** the rivals right ahead and right behind in your class, with gap, pace, energy, stops and tyres (compound, laps on them and the lap they were changed in).
 - **Delta Trace:** where the time goes along the lap and in each corner.
 - **Lap Log, Session, Flags and Flat Map:** your laps, the time left, the flags with a warning for slow cars ahead, and the lap as a straight line.
 
@@ -155,7 +155,8 @@ Choose them in **Appearance → Skin**. Each simulator has its own skin, and the
 | Pit Helper, Head to Head, Flags, Session, Lap Log, Delta Trace, Flat Map | ✅ | ✅ |
 | Speed limit of the pit lane | – | ✅ |
 | Energy or fuel of the rivals | ✅ online, when the server gives it | – |
-| Tyres of the rivals | AI cars only | cars of the same model as yours |
+| Compound of the rivals | AI cars only | cars of the same model as yours |
+| Laps on the tyres of the rivals | ✅ exact for AI cars, worked out from the stops online (~) | ✅ worked out from the stops (~) |
 | Penalties | ✅ | ✅ |
 | Country flags | online, when the game gives the country | ✅ |
 | Licence, safety rating, iRating | – | ✅ |
