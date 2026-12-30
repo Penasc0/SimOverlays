@@ -64,7 +64,9 @@ Standings by class, Relative, Overtake Alert, Weather and Forecast.
 
 <img src="images/race.png" width="900" alt="Standings, relative, overtake alert, weather and forecast">
 
-Track Map with every car in the colour of its class and a yellow strip where you would rejoin after a stop, and a Radar for the cars beside you.
+Track Map with every car in the colour of its class, the corner numbers, your place in the pits (the P) and a yellow strip where you would rejoin after a stop. In Le Mans Ultimate it also shows the pit lane, and paints in yellow the sectors with a yellow flag. Beside it, a Radar for the cars around you.
+
+The corners are counted from the shape of the circuit, so in some places the numbers may differ from the official ones.
 
 <img src="images/map-radar.png" width="600" alt="Track map and radar">
 
@@ -145,6 +147,7 @@ Choose them in **Appearance → Skin**. Each simulator has its own skin, and the
 |---|:---:|:---:|
 | Standings, Relative, Overtake Alert | ✅ | ✅ |
 | Track Map | ✅ from the game, with the same orientation | ✅ drawn as you drive |
+| Pit lane and yellow sectors on the map | ✅ | – |
 | Radar | ✅ | ✅ simplified |
 | Fuel, Damage, Weather | ✅ | ✅ |
 | Virtual energy | ✅ | – |
