@@ -113,7 +113,7 @@ Choose them in **Appearance → Skin**. Each simulator has its own skin, and the
 
 ## The app
 
-**Every overlay has its own options,** with a live preview. In Standings and Relative you choose apart the tyres, the virtual energy and the fuel, and when something does not fit the app says so and can make the overlay wider.
+**Every overlay has its own options,** with a live preview. In Standings and Relative you choose apart the tyres, the virtual energy (in percentage) and the fuel of the cars without it (in litres or gallons), and when something does not fit the app says so and can make the overlay wider.
 
 <img src="images/app-overlays.png" width="820" alt="Overlays page">
 
@@ -155,9 +155,9 @@ Choose them in **Appearance → Skin**. Each simulator has its own skin, and the
 | Pit Helper, Head to Head, Flags, Session, Lap Log, Delta Trace, Flat Map | ✅ | ✅ |
 | Speed limit of the pit lane | – | ✅ |
 | Virtual energy of the rivals | ✅ | – |
-| Fuel of the rivals | ✅ online, when the server gives it | – |
+| Fuel of the rivals, in litres | ✅ AI cars; online, only when the server gives it | – |
 | Class colours | ✅ the ones of the game | ✅ the ones of each race |
-| Compound of the rivals | AI cars only | cars of the same model as yours |
+| Compound of the rivals | ✅ | cars of the same model as yours |
 | Laps on the tyres of the rivals | ✅ exact for AI cars, worked out from the stops online (~) | ✅ worked out from the stops (~) |
 | Penalties | ✅ | ✅ |
 | Country flags | online, when the game gives the country | ✅ |
