@@ -64,7 +64,7 @@ Standings by class, Relative, Overtake Alert, Weather and Forecast.
 
 <img src="images/race.png" width="900" alt="Standings, relative, overtake alert, weather and forecast">
 
-Track Map with every car in the colour of its class, the corner numbers, your place in the pits (the P) and a yellow strip where you would rejoin after a stop. In Le Mans Ultimate it also shows the pit lane, and paints in yellow the sectors with a yellow flag. Beside it, a Radar for the cars around you.
+Track Map with every car in the colour of its class, the corner numbers, your place in the pits (the P) and a yellow strip where you would rejoin after a stop. In Le Mans Ultimate it also shows the pit lane, and the sectors with a yellow flag pulse in yellow. Beside it, a Radar for the cars around you.
 
 The corners are counted from the shape of the circuit, so in some places the numbers may differ from the official ones.
 
@@ -89,7 +89,7 @@ A fuel calculator that says what to add at the stop, the laps to stop in and the
 
 ### 🎮 Driving
 
-Pedals, steering, gear, speed and revolutions, with three wheels to choose from. There are also a Speed Trace, a Delta Bar and the Delta Sectors.
+Pedals, steering, gear, speed and revolutions, with three wheels to choose from. With the Le Mans Ultimate skin you can hide the round dial. There are also a Speed Trace, a Delta Bar and the Delta Sectors.
 
 <img src="images/input.gif" width="520" alt="Input Telemetry with the GT, Formula and round wheels">
 
