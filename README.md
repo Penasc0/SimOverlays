@@ -83,7 +83,7 @@ These seven start turned off. Turn on the ones you want on the **Overlays** page
 
 ### 🔧 Car
 
-A fuel calculator that says what to add at the stop, the laps to stop in and the target for one more lap (virtual energy too, for the LMU cars that use it), tyre temperature, pressure and wear, and damage.
+A fuel calculator that says what to put in if you stop this lap, the laps to stop in and how much to save for one more lap (virtual energy too, for the LMU cars that use it), tyre temperature, pressure and wear, and damage.
 
 <img src="images/car.png" width="820" alt="Fuel calculator, tyres and damage">
 
