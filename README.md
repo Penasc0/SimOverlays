@@ -35,7 +35,7 @@
 
 1. [Download the installer](https://github.com/Penasc0/SimOverlays/releases/latest/download/SimOverlays-Setup.exe) and run it. It needs 64-bit Windows 10 or 11, and no administrator rights.
 2. Windows may say that it does not know the publisher, because the installer has no paid digital signature. Choose **More info**, then **Run anyway**.
-3. Run the game in **borderless** or windowed mode. Exclusive full screen cannot show overlays.
+3. Run the game in **borderless** or windowed mode. Exclusive full screen cannot show overlays. With Alt+Tab the overlays hide, and come back with the game.
 
 From then on, new versions arrive by themselves. The app finds them while it is open, but leaves you alone while a game is running. When one is ready it says what changed: choose **Restart and update**, or **Later**.
 
@@ -83,7 +83,7 @@ These seven start turned off. Turn on the ones you want on the **Overlays** page
 
 ### 🔧 Car
 
-A fuel calculator that says what to put in if you stop this lap, the laps to stop in and how much to save for one more lap (virtual energy too, for the LMU cars that use it), tyre temperature, pressure and wear, and damage.
+A fuel calculator that says what to put in if you stop this lap, the laps to stop in and the target per lap to go one lap further (virtual energy too, for the LMU cars that use it), tyre temperature, pressure and wear, and damage.
 
 <img src="images/car.png" width="820" alt="Fuel calculator, tyres and damage">
 
