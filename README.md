@@ -26,7 +26,8 @@
 - 🔀 **A layout for each session:** Practice, Qualifying, Race and Endurance, changed by itself
 - ⛽ **Strategy:** where you would rejoin after a stop, the laps to stop in, and what your rivals have left
 - 📈 **Lap telemetry:** compare two laps and see where the time goes, corner by corner
-- 🚦 **Made for multiclass:** every class with its own standings and the colour the game gives it
+- 🚦 **Made for multiclass:** every class with its own standings, its own shape on the map and the colour the game gives it
+- ✨ **Alive:** the rows glide when somebody is passed, in green for who gains and in red for who loses
 - 🌗 **Dark or light window,** or the same as Windows
 - 🔄 **Starts with Windows and updates itself,** never with a game open
 - 🔒 **Nothing is installed in the games.** The app only reads the data they publish, and your laps stay on your computer
@@ -64,7 +65,11 @@ Standings by class, Relative, Overtake Alert, Weather and Forecast. In a race, t
 
 <img src="images/race.png" width="900" alt="Standings, relative, overtake alert, weather and forecast">
 
-Track Map with every car in the colour of its class, the corner numbers, your place in the pits (the P) and a yellow strip where you would rejoin after a stop. In Le Mans Ultimate it also shows the pit lane, and the sectors with a yellow flag pulse in yellow. Beside it, a Radar for the cars around you.
+**Overtakes are animated.** In Standings and Relative the rows glide to their new places. New flags, penalties and the best lap of the class light up too. The option *Animations* of each overlay turns it off.
+
+<img src="images/overtake.gif" width="820" alt="A driver passes another: the rows change places in green and red, in the standings and in the relative">
+
+Track Map with every car in the shape and the colour of its class (circles for the fastest, then squares, diamonds, triangles and hexagons), the corner numbers, your place in the pits (the P) and a yellow strip where you would rejoin after a stop. In Le Mans Ultimate it also shows the pit lane, and the sectors with a yellow flag pulse in yellow. Beside it, a Radar for the cars around you.
 
 The corners are counted from the shape of the circuit, so in some places the numbers may differ from the official ones.
 
@@ -164,6 +169,7 @@ Choose them in **Appearance → Skin**. Each simulator has its own skin, and the
 | Class colours | ✅ the ones of the game | ✅ the ones of each race |
 | Compound of the rivals | ✅ | cars of the same model as yours |
 | Penalties | ✅ | ✅ |
+| Towed cars (TOW instead of PIT) | – | ✅ in races, worked out by the app for the other cars |
 | Country flags | online, when the game gives the country | ✅ |
 | Licence, safety rating, iRating | – | ✅ |
 
